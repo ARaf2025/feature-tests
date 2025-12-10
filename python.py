@@ -39,6 +39,7 @@ def expired_auth_headers():
     [
         # Позитивные сценарии (201) — валидный токен
         ({"user_id": USER_ID, "title": "Пройти урок по API"}, 201, "Валидный title", False),
+        ({"user_id": USER_ID, "title": "Перед прохождением урока по API нужно подготовиться дополнительно"}, 201, "Валидный title (подготовка)", False),
         ({"user_id": USER_ID, "title": "Перед прохождением урока по API нужно подготовиться"}, 201, "Валидный title (подготовка)", False),
         ({"user_id": USER_ID, "title": "Закончить урок по API"}, 201, "Другой валидный title", False),
         ({"user_id": USER_ID, "title": "П"}, 201, "Минимальный title (1 символ)", False),
